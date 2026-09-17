@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <title>研究問題概念心智圖</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .node-pill {
+      transition: all 0.2s ease-in-out;
+    }
+    .node-pill:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased p-6">
+  <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm max-w-5xl mx-auto">
+    
+    <!-- 頂部標題與切換鈕 -->
+    <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-200">
+      <div>
+        <div class="flex items-center gap-2">
+          <span class="inline-block w-3 h-3 rounded-full bg-emerald-500 animate-pulse"></span>
+          <h1 class="text-lg font-bold text-slate-900">三大核心研究問題概念心智圖 (Interactive Mind Map)</h1>
+        </div>
+        <p class="text-xs text-slate-500 mt-1">點選標籤切換檢視「軌道 A：AI 鷹架行動研究」或「軌道 B：國軍招募角色論文主體」</p>
+      </div>
+
+      <div class="flex bg-slate-100 p-1 rounded-xl border border-slate-200">
+        <button id="btnTrackA" onclick="switchTrack('A')" class="px-4 py-1.5 text-xs font-semibold rounded-lg bg-white text-slate-900 shadow-sm border border-slate-200 transition-all">
+          軌道 A：AI 鷹架行動研究 (第 3 節)
+        </button>
+        <button id="btnTrackB" onclick="switchTrack('B')" class="px-4 py-1.5 text-xs font-semibold rounded-lg text-slate-600 hover:text-slate-900 transition-all">
+          軌道 B：國軍招募研究 (第 1-2 節)
+        </button>
+      </div>
+    </div>
+
+    <!-- 軌道 A 心智圖容器 -->
+    <div id="containerA" class="mt-6 space-y-6">
+      <div class="text-center">
+        <div class="inline-block px-5 py-2.5 rounded-xl bg-blue-50 border border-blue-200 text-blue-700 font-bold text-sm shadow-sm">
+          🎯 核心主軸：AI Agent 賦能研究生文獻探討之教學行動研究 (SoTL)
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <!-- RQ1 -->
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 flex flex-col justify-between shadow-xs">
+          <div>
+            <div class="flex items-center gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded text-xs font-bold bg-blue-600 text-white">RQ1</span>
+              <h3 class="font-bold text-sm text-slate-900">教學設計與鷹架架構</h3>
+            </div>
+            <p class="text-xs text-slate-600 mb-3">如何建構以 AI Agent 為核心的漸進式引導（Progressive Scaffolding）？</p>
+            
+            <div class="space-y-2 text-xs">
+              <div class="node-pill bg-white p-3 rounded-lg border border-slate-200 shadow-xs">
+                <span class="font-bold text-blue-700">1. 四階漸進引導階梯</span>
+                <div class="text-[11px] text-slate-500 mt-0.5">問題定錨與概念解構 ➔ 結構化檢索 ➔ 文獻矩陣辯證 ➔ 學術改寫審查</div>
+              </div>
+              <div class="node-pill bg-white p-3 rounded-lg border border-slate-200 shadow-xs">
+                <span class="font-bold text-blue-700">2. 人機分工架構 (HITL)</span>
+                <div class="text-[11px] text-slate-500 mt-0.5">維持研究生學術主體性，Agent 擔任批判性審查者 (Socratic Reviewer)</div>
+              </div>
+              <div class="node-pill bg-white p-3 rounded-lg border border-slate-200 shadow-xs">
+                <span class="font-bold text-blue-700">3. 主題動態適應</span>
+                <div class="text-[11px] text-slate-500 mt-0.5">質性研究微觀脈絡 vs. 跨學科文獻綜整之動態適配機制</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RQ2 -->
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 flex flex-col justify-between shadow-xs">
+          <div>
+            <div class="flex items-center gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded text-xs font-bold bg-emerald-600 text-white">RQ2</span>
+              <h3 class="font-bold text-sm text-slate-900">認知轉變與歷程軌跡</h3>
+            </div>
+            <p class="text-xs text-slate-600 mb-3">動機、檢索策略與認知負荷（外在/內在/增生）之動態轉變？</p>
+            
+            <div class="space-y-2 text-xs">
+              <div class="node-pill bg-white p-3 rounded-lg border border-slate-200 shadow-xs">
+                <span class="font-bold text-emerald-700">1. 研究動機與自我效能</span>
+                <div class="text-[11px] text-slate-500 mt-0.5">寫作焦慮降低，學術研究自我效能 (Academic Self-Efficacy) 提升</div>
+              </div>
+              <div class="node-pill bg-white p-3 rounded-lg border border-slate-200 shadow-xs">
+                <span class="font-bold text-emerald-700">2. 檢索策略行為遷移</span>
+                <div class="text-[11px] text-slate-500 mt-0.5">機械關鍵字查準 ➔ 概念對話式探勘與引用網絡延伸</div>
+              </div>
+              <div class="node-pill bg-white p-3 rounded-lg border border-slate-200 shadow-xs">
+                <span class="font-bold text-emerald-700">3. 認知負荷重組 (CLT)</span>
+                <div class="text-[11px] text-slate-500 mt-0.5">排版無效外部負荷降低，認知餘裕轉向增生負荷 (高階理論批判)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RQ3 -->
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 flex flex-col justify-between shadow-xs">
+          <div>
+            <div class="flex items-center gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded text-xs font-bold bg-amber-600 text-white">RQ3</span>
+              <h3 class="font-bold text-sm text-slate-900">人機協作瓶頸與質性障礙</h3>
+            </div>
+            <p class="text-xs text-slate-600 mb-3">協作時最常遭遇的質性障礙、幻覺識別與批判性思維斷層？</p>
+            
+            <div class="space-y-2 text-xs">
+              <div class="node-pill bg-white p-3 rounded-lg border border-slate-200 shadow-xs">
+                <span class="font-bold text-amber-700">1. 知識真實性危機</span>
+                <div class="text-[11px] text-slate-500 mt-0.5">AI 幻覺文獻識別困難、近三年時效缺口查核成本</div>
+              </div>
+              <div class="node-pill bg-white p-3 rounded-lg border border-slate-200 shadow-xs">
+                <span class="font-bold text-amber-700">2. 批判反思鈍化</span>
+                <div class="text-[11px] text-slate-500 mt-0.5">易被動接受表面摘要，文本拼貼感重、缺乏研究者論述主線</div>
+              </div>
+              <div class="node-pill bg-white p-3 rounded-lg border border-slate-200 shadow-xs">
+                <span class="font-bold text-amber-700">3. 技能退化與倫理焦慮</span>
+                <div class="text-[11px] text-slate-500 mt-0.5">Algorithmic Deskilling 疑慮，學術誠信界線模糊</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 軌道 B 心智圖容器 (預設隱藏) -->
+    <div id="containerB" class="mt-6 space-y-6 hidden">
+      <div class="text-center">
+        <div class="inline-block px-5 py-2.5 rounded-xl bg-purple-50 border border-purple-200 text-purple-700 font-bold text-sm shadow-sm">
+          🎖️ 論文主體：同為招募者，何以遠近有別？新訓中心不同招募角色關係建構之研究
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <!-- RQ1 -->
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 flex flex-col justify-between shadow-xs">
+          <div>
+            <div class="flex items-center gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded text-xs font-bold bg-purple-600 text-white">RQ1</span>
+              <h3 class="font-bold text-sm text-slate-900">角色定位與結構張力</h3>
+            </div>
+            <p class="text-xs text-slate-600 mb-3">專職 vs. 幹部招募員在體制與任務衝突中，如何調適角色張力？</p>
+            
+            <div class="space-y-2 text-xs">
+              <div class="node-pill bg-white p-3 rounded-lg border border-slate-200 shadow-xs">
+                <span class="font-bold text-purple-700">1. 專職招募員</span>
+                <div class="text-[11px] text-slate-500 mt-0.5">地區招募中心編制、績效指標 (KPI) 導向、體制外「客卿」視角</div>
+              </div>
+              <div class="node-pill bg-white p-3 rounded-lg border border-slate-200 shadow-xs">
+                <span class="font-bold text-purple-700">2. 幹部招募員 (教育班長)</span>
+                <div class="text-[11px] text-slate-500 mt-0.5">連隊常態作息管理、生活管教威嚴 vs. 親善招募雙重角色衝突</div>
+              </div>
+              <div class="node-pill bg-white p-3 rounded-lg border border-slate-200 shadow-xs">
+                <span class="font-bold text-purple-700">3. 角色邊界與分工張力</span>
+                <div class="text-[11px] text-slate-500 mt-0.5">任務重疊、權責不清、連隊內部潛在競爭與互信考驗</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RQ2 -->
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 flex flex-col justify-between shadow-xs">
+          <div>
+            <div class="flex items-center gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded text-xs font-bold bg-indigo-600 text-white">RQ2</span>
+              <h3 class="font-bold text-sm text-slate-900">在營情境與信任建構歷程</h3>
+            </div>
+            <p class="text-xs text-slate-600 mb-3">與軍事訓練役新兵互動時，何以產生「親疏遠近」之別？</p>
+            
+            <div class="space-y-2 text-xs">
+              <div class="node-pill bg-white p-3 rounded-lg border border-slate-200 shadow-xs">
+                <span class="font-bold text-indigo-700">1. 情感信任 (Affect-based Trust)</span>
+                <div class="text-[11px] text-slate-500 mt-0.5">連隊幹部生活陪伴、情緒同理、高接觸頻率與同理共感</div>
+              </div>
+              <div class="node-pill bg-white p-3 rounded-lg border border-slate-200 shadow-xs">
+                <span class="font-bold text-indigo-700">2. 認知信任 (Cognition-based Trust)</span>
+                <div class="text-[11px] text-slate-500 mt-0.5">專職招募員制度規則解說、留營待遇與軍旅生涯專業規劃</div>
+              </div>
+              <div class="node-pill bg-white p-3 rounded-lg border border-slate-200 shadow-xs">
+                <span class="font-bold text-indigo-700">3. 權力距離防衛機制</span>
+                <div class="text-[11px] text-slate-500 mt-0.5">新兵防備心理：面對招募宣導之保留 vs. 面對管教幹部之敬畏</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RQ3 -->
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 flex flex-col justify-between shadow-xs">
+          <div>
+            <div class="flex items-center gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded text-xs font-bold bg-rose-600 text-white">RQ3</span>
+              <h3 class="font-bold text-sm text-slate-900">說服策略與協同機制</h3>
+            </div>
+            <p class="text-xs text-slate-600 mb-3">兩類角色採取何種說服策略？如何由競爭走向協同？</p>
+            
+            <div class="space-y-2 text-xs">
+              <div class="node-pill bg-white p-3 rounded-lg border border-slate-200 shadow-xs">
+                <span class="font-bold text-rose-700">1. 說服策略光譜</span>
+                <div class="text-[11px] text-slate-500 mt-0.5">理路 (福利制度) vs. 情理 (兄弟情誼/退伍迷惘) vs. 威信 (軍事示範)</div>
+              </div>
+              <div class="node-pill bg-white p-3 rounded-lg border border-slate-200 shadow-xs">
+                <span class="font-bold text-rose-700">2. 實務協同瓶頸</span>
+                <div class="text-[11px] text-slate-500 mt-0.5">轉介機制不及時、作息干擾、缺乏部隊協同合作獎勵機制</div>
+              </div>
+              <div class="node-pill bg-white p-3 rounded-lg border border-slate-200 shadow-xs">
+                <span class="font-bold text-rose-700">3. 協同合作優化機制</span>
+                <div class="text-[11px] text-slate-500 mt-0.5">建立在營招募角色分工 SOP、雙軌培訓與常態溝通渠道</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 底部說明列 -->
+    <div class="mt-6 pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between text-xs text-slate-500 gap-2">
+      <span>📌 目標時程：10月中完成第二章文獻探討 ➔ 10月底第三章研究方法 ➔ 11月初正式口試</span>
+      <span>可於瀏覽器直接開啟檢視</span>
+    </div>
+
+  </div>
+
+  <script>
+    function switchTrack(track) {
+      const containerA = document.getElementById('containerA');
+      const containerB = document.getElementById('containerB');
+      const btnTrackA = document.getElementById('btnTrackA');
+      const btnTrackB = document.getElementById('btnTrackB');
+
+      if (track === 'A') {
+        containerA.classList.remove('hidden');
+        containerB.classList.add('hidden');
+        btnTrackA.className = 'px-4 py-1.5 text-xs font-semibold rounded-lg bg-white text-slate-900 shadow-sm border border-slate-200 transition-all';
+        btnTrackB.className = 'px-4 py-1.5 text-xs font-semibold rounded-lg text-slate-600 hover:text-slate-900 transition-all';
+      } else {
+        containerA.classList.add('hidden');
+        containerB.classList.remove('hidden');
+        btnTrackB.className = 'px-4 py-1.5 text-xs font-semibold rounded-lg bg-white text-slate-900 shadow-sm border border-slate-200 transition-all';
+        btnTrackA.className = 'px-4 py-1.5 text-xs font-semibold rounded-lg text-slate-600 hover:text-slate-900 transition-all';
+      }
+    }
+  </script>
+</body>
+</html>
