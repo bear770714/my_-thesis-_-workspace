@@ -1,0 +1,41 @@
+{
+  "sequence_id": "12",
+  "candidate_file": "candidate_papers_12.md",
+  "query": "recruiter AND trustworthiness AND (applicant OR employee)",
+  "last_updated": "2026-11-19 16:29:16",
+  "summary": {
+    "total_candidates": 10,
+    "total_included": 2,
+    "oa_downloaded": 0,
+    "subscription_provided": 2,
+    "subscription_pending": 0
+  },
+  "oa_downloaded_papers": [],
+  "subscription_provided_papers": [
+    {
+      "index": 1,
+      "title": "The role of trustworthiness in recruitment and selection: A review and guide for future research",
+      "first_author": "Klotz",
+      "year": 2013,
+      "source": "Journal of Organizational Behavior",
+      "doi": "https://doi.org/10.1002/job.1891",
+      "pdf_filename": "2013_Klotz_The_role_of_trustworthiness_in_recr.pdf",
+      "pdf_path": "01_papers\\raw_pdf\\2013_Klotz_The_role_of_trustworthiness_in_recr.pdf",
+      "file_size_kb": 189.6,
+      "provided_time": "2026-11-19 16:20:15"
+    },
+    {
+      "index": 2,
+      "title": "WHERE HAS MY RECRUITER GONE? THE EFFECTS OF TRUSTWORTHY RECRUITER BEHAVIOR ON APPLICANT JOB INTENTIONS",
+      "first_author": "McLaughlin",
+      "year": 2017,
+      "source": "未列明期刊/研討會",
+      "doi": "無 DOI",
+      "pdf_filename": "2017_McLaughlin_WHERE_HAS_MY_RECRUITER_GONE_THE_EF.pdf",
+      "pdf_path": "01_papers\\raw_pdf\\2017_McLaughlin_WHERE_HAS_MY_RECRUITER_GONE_THE_EF.pdf",
+      "file_size_kb": 1191.1,
+      "provided_time": "2026-11-19 16:29:16"
+    }
+  ],
+  "subscription_pending_papers": []
+}

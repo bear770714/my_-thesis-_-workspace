@@ -1,0 +1,57 @@
+{
+  "last_updated": "2026-11-19 16:25:57",
+  "total_ingested": 3,
+  "papers": [
+    {
+      "id": "EXT-01",
+      "filename": "1995_Mayer_An_Integrative_Model_of_Organizatio.pdf",
+      "filepath": "C:\\菸酒生\\碩二\\大數據\\my_ thesis _ workspace\\01_papers\\raw_pdf\\1995_Mayer_An_Integrative_Model_of_Organizatio.pdf",
+      "title": "An Integrative Model of Organizational Trust",
+      "first_author": "Mayer",
+      "year": "1995",
+      "source": "The Academy of Management Review",
+      "doi": "https://doi.org/10.5465/amr.1995.9508080335",
+      "raw_doi": "10.5465/amr.1995.9508080335",
+      "source_tag": "外部自尋",
+      "service": "CrossRef",
+      "resolution_method": "researcher_doi_override",
+      "original_filename": "Mayer-IntegrativeModelOrganizational-1995.pdf",
+      "file_size_kb": 1784.0,
+      "ingested_time": "2026-10-15 16:14:39"
+    },
+    {
+      "id": "EXT-02",
+      "filename": "1998_Phillips_EFFECTS_OF_REALISTIC_JOB_PREVIEWS_O.pdf",
+      "filepath": "C:\\菸酒生\\碩二\\大數據\\my_ thesis _ workspace\\01_papers\\raw_pdf\\1998_Phillips_EFFECTS_OF_REALISTIC_JOB_PREVIEWS_O.pdf",
+      "title": "EFFECTS OF REALISTIC JOB PREVIEWS ON MULTIPLE ORGANIZATIONAL OUTCOMES: A META-ANALYSIS.",
+      "first_author": "Phillips",
+      "year": "1998",
+      "source": "Academy of Management Journal",
+      "doi": "https://doi.org/10.2307/256964",
+      "raw_doi": "10.2307/256964",
+      "source_tag": "外部自尋",
+      "service": "CrossRef Title Search",
+      "resolution_method": "CrossRef Title Search",
+      "original_filename": "Phillips-EffectsRealisticJob-1998.pdf",
+      "file_size_kb": 851.6,
+      "ingested_time": "2026-10-15 16:14:39"
+    },
+    {
+      "id": "EXT-03",
+      "filename": "2013_Klotz_The_role_of_trustworthiness_in_recr.pdf",
+      "filepath": "C:\\菸酒生\\碩二\\大數據\\my_ thesis _ workspace\\01_papers\\raw_pdf\\2013_Klotz_The_role_of_trustworthiness_in_recr.pdf",
+      "title": "The role of trustworthiness in recruitment and selection: A review and guide for future research",
+      "first_author": "Klotz",
+      "year": "2013",
+      "source": "Journal of Organizational Behavior",
+      "doi": "https://doi.org/10.1002/job.1891",
+      "raw_doi": "10.1002/job.1891",
+      "source_tag": "外部自尋",
+      "service": "CrossRef",
+      "resolution_method": "CrossRef",
+      "original_filename": "The_role_of_trustworthiness_in_recruitme.pdf",
+      "file_size_kb": 189.6,
+      "ingested_time": "2026-10-15 16:14:39"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "Mayer-IntegrativeModelOrganizational-1995.pdf": {
+    "doi": "10.5465/amr.1995.9508080335",
+    "sha256": "6dcad8c9305f98cef68528241ec3beba4f97c21568da806a169ff380694c96cc",
+    "expected_year": "1995",
+    "saved_at": "2026-10-15T16:00:56",
+    "verified_title": "An Integrative Model of Organizational Trust",
+    "verified_source": "The Academy of Management Review"
+  },
+  "Miller, Johnson, Hart, & Peterson (1999). A test of antecedents and outcomes of employee role negotiation ability. Journal of Applied Communication Research, 27, 24–48.pdf": {
+    "doi": "10.1080/00909889909365522",
+    "sha256": "462935d9d316369c0d9061b09ce2b06b9fee35867f31c56882a3457993fbfd91",
+    "expected_year": "1999",
+    "saved_at": "2026-12-17T14:10:47",
+    "verified_title": "A test of antecedents and outcomes of employee role negotiation ability",
+    "verified_source": "Journal of Applied Communication Research"
+  }
+}

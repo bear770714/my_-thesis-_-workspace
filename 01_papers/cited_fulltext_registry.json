@@ -1,0 +1,1056 @@
+{
+ "description": "論文（thesis_1217修_20261217.docx）第一至三章引用文獻之全文登錄檔；由 cite_inventory 產生，供 paper_retriever_mcp 依作者／年份篩選與標註。",
+ "generated": "2026-12-17",
+ "counts": {
+  "已取得全文": 46,
+  "尚缺全文": 5,
+  "已取得全文（OCR 文字，未經人工全文校對）": 2,
+  "只有部分內容": 1
+ },
+ "references": [
+  {
+   "ref_id": "R01",
+   "citation": "王韋堯（2023）",
+   "authors": "王韋堯",
+   "year": "2023",
+   "title": "社群媒體對於國軍人才招募活動參與意圖影響之實證研究：媒體豐富度與期望確認理論的整合",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2023_王韋堯_社群媒體對於國軍人才招募活動參與意圖影響之實證研究：媒體豐富度與期望確.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2023_王韋堯_社群媒體對於國軍人才招募活動參與意圖影響之實證研究：媒體豐富度與期望確.md",
+   "doi": "",
+   "url": "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22111NTTU5213003%22.&searchmode=basic",
+   "cited_at": [
+    "p.2 L16"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R02",
+   "citation": "內政部戶政司（2026）",
+   "authors": "內政部戶政司",
+   "year": "2026",
+   "title": "民國115年7月戶口統計資料分析",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2026_內政部_民國115年7月戶口統計資料分析.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2026_內政部_民國115年7月戶口統計資料分析.md",
+   "doi": "",
+   "url": "https://www.moi.gov.tw/News_Content.aspx?n=2&s=340017",
+   "cited_at": [
+    "p.1 L12"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R03",
+   "citation": "李曾豐（2022）",
+   "authors": "李曾豐",
+   "year": "2022",
+   "title": "國軍人才招募策略及工作之探討",
+   "status": "尚缺全文",
+   "status_detail": "尚缺全文－政大全文延後公開至 2027/07/13",
+   "pdf_path": "",
+   "ocr_pdf_path": "",
+   "md_file": "",
+   "doi": "https://doi.org/10.6814/NCCU202200811",
+   "url": "",
+   "cited_at": [
+    "p.1 L13"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R04",
+   "citation": "林易萱（2020）",
+   "authors": "林易萱",
+   "year": "2020",
+   "title": "幹部領導與激勵行為對部屬工作績效影響之研究：以海軍陸戰隊新兵為例",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2020_林易萱_幹部領導與激勵行為對部屬工作績效影響之研究-以海軍陸戰隊新兵為例.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2020_林易萱_幹部領導與激勵行為對部屬工作績效影響之研究-以海軍陸戰隊新兵為例.md",
+   "doi": "",
+   "url": "https://ndltd.ncl.edu.tw/cgibin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22108NPTU1121011%22.&searchmode=basic",
+   "cited_at": [
+    "p.10 L56"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R05",
+   "citation": "林政冀（2017）",
+   "authors": "林政冀",
+   "year": "2017",
+   "title": "從國軍招募員之觀點探討招募績效之影響因素",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2017_林政冀_從國軍招募員之觀點探討招募績效之影響因素.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2017_林政冀_從國軍招募員之觀點探討招募績效之影響因素.md",
+   "doi": "",
+   "url": "https://ndltd.ncl.edu.tw/handle/qa2zc7",
+   "cited_at": [
+    "p.5 L29",
+    "p.9 L52",
+    "p.32 L188",
+    "p.32 L189",
+    "p.34 L203"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R06",
+   "citation": "國防部（2025a）",
+   "authors": "國防部",
+   "year": "2025a",
+   "title": "國軍115年志願士兵甄選簡章",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2026_國防部人才招募中心_國軍115年志願士兵甄選簡章.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2026_國防部人才招募中心_國軍115年志願士兵甄選簡章.md",
+   "doi": "",
+   "url": "https://air.mnd.gov.tw/Files/News/%e5%9c%8b%e8%bb%8d115%e5%b9%b4%e5%bf%97%e9%a1%98%e5%a3%ab%e5%85%b5%e7%94%84%e9%81%b8%e7%b0%a1%e7%ab%a0_202512230255.pdf",
+   "cited_at": [
+    "p.3 L18",
+    "p.9 L47"
+   ],
+   "note": "檔名年份 2026，論文標 2025a（簡章於 2025 年 11 月發布）"
+  },
+  {
+   "ref_id": "R07",
+   "citation": "國防部（2025b）",
+   "authors": "國防部",
+   "year": "2025b",
+   "title": "廣儲優質人力",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2025_國防部_廣儲優質人力（網頁存檔）.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2025_國防部_廣儲優質人力（網頁存檔）.md",
+   "doi": "",
+   "url": "https://www.mnd.gov.tw/publication/85278",
+   "cited_at": [
+    "p.1 L14"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R08",
+   "citation": "傅朝任（2023）",
+   "authors": "傅朝任",
+   "year": "2023",
+   "title": "應用層級分析法探討影響招募員工作壓力之重要因素：以北部憲兵招募員為例",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2023_傅朝任_應用層級分析法探討影響招募員工作壓力之重要因素——以北部憲兵招募員為例.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2023_傅朝任_應用層級分析法探討影響招募員工作壓力之重要因素——以北部憲兵招募員為例.md",
+   "doi": "",
+   "url": "",
+   "cited_at": [
+    "p.5 L29",
+    "p.9 L53"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R09",
+   "citation": "勞動部（2025）",
+   "authors": "勞動部",
+   "year": "2025",
+   "title": "113年15-29歲青年勞工就業狀況調查統計結果",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2025_勞動部_113年15-29歲青年勞工就業狀況調查統計結果（新聞稿）.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2025_勞動部_113年15-29歲青年勞工就業狀況調查統計結果（新聞稿）.md",
+   "doi": "",
+   "url": "https://www.mol.gov.tw/1607/1632/1640/79694/",
+   "cited_at": [
+    "p.2 L15"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R10",
+   "citation": "曾文煌（2025）",
+   "authors": "曾文煌",
+   "year": "2025",
+   "title": "國防部主管115年度單位預算評估報告",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2025_立法院預算中心_國防部主管115年度單位預算評估報告.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2025_立法院預算中心_國防部主管115年度單位預算評估報告.md",
+   "doi": "",
+   "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=56171",
+   "cited_at": [
+    "p.1 L13"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R11",
+   "citation": "曾文煌與鄧凱文（2026）",
+   "authors": "曾文煌、鄧凱文",
+   "year": "2026",
+   "title": "截至115年4月底止國軍志願役人力編現比仍不及八成，國防部於籌編高額武器裝備採購預算之際，亦應妥謀因應對策",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2026_立法院預算中心_115年度中央政府保衛國家安全及強化不對稱戰力計畫採購特別預算案評估報.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2026_立法院預算中心_115年度中央政府保衛國家安全及強化不對稱戰力計畫採購特別預算案評估報.md",
+   "doi": "",
+   "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56662&pid=262812",
+   "cited_at": [
+    "p.1 L12"
+   ],
+   "note": "引用單位為報告中的一節；已取得該節官方網頁全文（非整本報告）；為特別預算案評估報告中的一章；參考文獻缺所屬報告名稱"
+  },
+  {
+   "ref_id": "R12",
+   "citation": "曾柏惇（2019）",
+   "authors": "曾柏惇",
+   "year": "2019",
+   "title": "領導統御、軍人形象與薪資待遇對提升新兵轉服留營成效之研究：以嘉義地區某新訓中心為例",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2019_曾柏惇_領導統御、軍人形象與薪資待遇對提升新兵轉服留營成效之研究－以嘉義地區某.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2019_曾柏惇_領導統御、軍人形象與薪資待遇對提升新兵轉服留營成效之研究－以嘉義地區某.md",
+   "doi": "",
+   "url": "https://nhuir.nhu.edu.tw/handle/987654321/28004",
+   "cited_at": [
+    "p.5 L29",
+    "p.10 L58"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R13",
+   "citation": "黃金儀（2025）",
+   "authors": "黃金儀",
+   "year": "2025",
+   "title": "國軍招募員溝通方式對義務役士兵轉服評估之影響",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2025_黃金儀_國軍招募員溝通方式對義務役士兵轉服評估之影響.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2025_黃金儀_國軍招募員溝通方式對義務役士兵轉服評估之影響.md",
+   "doi": "",
+   "url": "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22113NDU00383015%22.&searchmode=basic",
+   "cited_at": [
+    "p.5 L29",
+    "p.33 L195",
+    "p.34 L203"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R14",
+   "citation": "廖偉辰（2024）",
+   "authors": "廖偉辰",
+   "year": "2024",
+   "title": "人際招募對轉服志願役影響之探討：以陸軍某步兵旅為例",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2024_廖偉辰_人際招募對轉服志願役影響之探討－以陸軍某步兵旅為例.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2024_廖偉辰_人際招募對轉服志願役影響之探討－以陸軍某步兵旅為例.md",
+   "doi": "",
+   "url": "",
+   "cited_at": [
+    "p.4 L24",
+    "p.5 L26",
+    "p.5 L29",
+    "p.11 L61",
+    "p.23 L126",
+    "p.33 L199"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R15",
+   "citation": "臺北市政府兵役局（2023）",
+   "authors": "臺北市政府兵役局",
+   "year": "2023",
+   "title": "各年次役男服役役期宣導",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2023_臺北市政府兵役局_各年次役男服役役期宣導（網頁存檔）.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2023_臺北市政府兵役局_各年次役男服役役期宣導（網頁存檔）.md",
+   "doi": "",
+   "url": "https://docms.gov.taipei/News_Content.aspx?n=9CE823427BDED2CB&sms=78D644F2755ACCAA&s=950EB2BE3E4B1011",
+   "cited_at": [
+    "p.2 L17"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R16",
+   "citation": "錢淑芬（2009）",
+   "authors": "錢淑芬",
+   "year": "2009",
+   "title": "階級、符號與角色：軍事社會化的模塑技術",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2009_錢淑芬_階級、符號與角色：軍事社會化的模塑技術.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2009_錢淑芬_階級、符號與角色：軍事社會化的模塑技術.md",
+   "doi": "https://doi.org/10.29857/FHKAJ.200912.0006",
+   "url": "",
+   "cited_at": [
+    "p.8 L46"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R17",
+   "citation": "錢淑芬（2010）",
+   "authors": "錢淑芬",
+   "year": "2010",
+   "title": "「穿制服的人」與制度化作用：軍人角色模塑的理論性探討",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2010_錢淑芬_「穿制服的人」與制度化作用：軍人角色模塑的理論性探討.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2010_錢淑芬_「穿制服的人」與制度化作用：軍人角色模塑的理論性探討.md",
+   "doi": "https://doi.org/10.29857/FHKAJ.201009.0003",
+   "url": "",
+   "cited_at": [
+    "p.11 L59"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R18",
+   "citation": "蔡佩圜（2020）",
+   "authors": "蔡佩圜",
+   "year": "2020",
+   "title": "國軍人才招募之策略研究",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2020_蔡佩圜_國軍人才招募之策略研究.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2020_蔡佩圜_國軍人才招募之策略研究.md",
+   "doi": "",
+   "url": "",
+   "cited_at": [
+    "p.2 L14",
+    "p.5 L29"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R19",
+   "citation": "謝沛宸（2025）",
+   "authors": "謝沛宸",
+   "year": "2025",
+   "title": "當軍人也可以當女人：國軍招募員的自我性別呈現",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2025_謝沛宸_當軍人也可以當女人－國軍招募員的自我性別呈現.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2025_謝沛宸_當軍人也可以當女人－國軍招募員的自我性別呈現.md",
+   "doi": "",
+   "url": "https://ah.lib.nccu.edu.tw/item?item_id=178306",
+   "cited_at": [
+    "p.32 L191",
+    "p.33 L193",
+    "p.34 L203"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R20",
+   "citation": "Baur 等人（2014）",
+   "authors": "Baur, J. E., Buckley, M. R., Bagdasarov, Z., & Dharmasiri, A. S.",
+   "year": "2014",
+   "title": "A historical approach to realistic job previews: An exploration into their origins, evolution, and recommendations for the future",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2014_Baur_A_historical_approach_to_realistic.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2014_Baur_A_historical_approach_to_realistic.md",
+   "doi": "https://doi.org/10.1108/JMH-06-2012-0046",
+   "url": "",
+   "cited_at": [
+    "p.27 L152"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R21",
+   "citation": "Berger 與 Calabrese（1975）",
+   "authors": "Berger, C. R., & Calabrese, R. J.",
+   "year": "1975",
+   "title": "Some explorations in initial interaction and beyond: Toward a developmental theory of interpersonal communication",
+   "status": "尚缺全文",
+   "status_detail": "尚缺全文－封閉訂閱期刊，無合法公開全文",
+   "pdf_path": "",
+   "ocr_pdf_path": "",
+   "md_file": "",
+   "doi": "https://doi.org/10.1111/j.1468-2958.1975.tb00258.x",
+   "url": "",
+   "cited_at": [
+    "p.33 L195"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R22",
+   "citation": "Biddle（1986）",
+   "authors": "Biddle, B. J.",
+   "year": "1986",
+   "title": "Recent developments in role theory",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/1986_Biddle_Recent_Developments_in_Role_Theory.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "1986_Biddle_Recent_Developments_in_Role_Theory.md",
+   "doi": "https://doi.org/10.1146/annurev.so.12.080186.000435",
+   "url": "",
+   "cited_at": [
+    "p.4 L25",
+    "p.13 L70",
+    "p.13 L71",
+    "p.14 L76",
+    "p.14 L80",
+    "p.15 L85",
+    "p.16 L88",
+    "p.16 L92",
+    "p.17 L96",
+    "p.18 L102",
+    "p.21 L112"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R23",
+   "citation": "Braun 與 Clarke（2006）",
+   "authors": "Braun, V., & Clarke, V.",
+   "year": "2006",
+   "title": "Using thematic analysis in psychology",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2006_Braun_Using_thematic_analysis_in_psycholo.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2006_Braun_Using_thematic_analysis_in_psycholo.md",
+   "doi": "https://doi.org/10.1191/1478088706qp063oa",
+   "url": "",
+   "cited_at": [
+    "p.49 L282",
+    "p.50 L288"
+   ],
+   "note": "作者手稿版：printed 為手稿頁碼，非期刊頁碼（期刊版 77–101）；作者手稿版，頁碼與期刊版不同"
+  },
+  {
+   "ref_id": "R24",
+   "citation": "Breaugh（2008）",
+   "authors": "Breaugh, J. A.",
+   "year": "2008",
+   "title": "Employee recruitment: Current knowledge and important areas for future research",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2008_Breaugh_Employee_recruitment_Current_knowl.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2008_Breaugh_Employee_recruitment_Current_knowl.md",
+   "doi": "https://doi.org/10.1016/j.hrmr.2008.07.003",
+   "url": "",
+   "cited_at": [
+    "p.5 L29",
+    "p.27 L154"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R25",
+   "citation": "Breaugh 與 Billings（1988）",
+   "authors": "Breaugh, J. A., & Billings, R. S.",
+   "year": "1988",
+   "title": "The realistic job preview: Five key elements and their importance for research and practice",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/1988_Breaugh_The_realistic_job_preview_Five_key.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "1988_Breaugh_The_realistic_job_preview_Five_key.md",
+   "doi": "https://doi.org/10.1007/BF01013761",
+   "url": "",
+   "cited_at": [
+    "p.27 L155",
+    "p.28 L156",
+    "p.28 L157",
+    "p.41 L224"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R26",
+   "citation": "Deeks 等人（2024）",
+   "authors": "Deeks, J. J., Higgins, J. P. T., Altman, D. G., McKenzie, J. E., & Veroniki, A. A.",
+   "year": "2024",
+   "title": "Chapter 10: Analysing data and undertaking meta-analyses",
+   "status": "尚缺全文",
+   "status_detail": "尚缺全文－引用版本 6.5 的 PDF 需 Cochrane 帳號；現行 6.5.1 網頁版已存參考",
+   "pdf_path": "",
+   "ocr_pdf_path": "",
+   "md_file": "",
+   "doi": "",
+   "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/PDF/v6.5",
+   "cited_at": [
+    "p.28 L162"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R27",
+   "citation": "Earnest 等人（2011）",
+   "authors": "Earnest, D. R., Allen, D. G., & Landis, R. S.",
+   "year": "2011",
+   "title": "Mechanisms linking realistic job previews with turnover: A meta-analytic path analysis",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2011_Earnest_Mechanisms_Linking_Realistic_Job_Pr.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2011_Earnest_Mechanisms_Linking_Realistic_Job_Pr.md",
+   "doi": "https://doi.org/10.1111/j.1744-6570.2011.01230.x",
+   "url": "",
+   "cited_at": [
+    "p.27 L154",
+    "p.28 L161",
+    "p.29 L163"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R28",
+   "citation": "Feng（2014）",
+   "authors": "Feng, B.",
+   "year": "2014",
+   "title": "When should advice be given?",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2014_Feng_When_Should_Advice_Be_Given_Assess.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2014_Feng_When_Should_Advice_Be_Given_Assess.md",
+   "doi": "https://doi.org/10.1177/0093650212456203",
+   "url": "",
+   "cited_at": [
+    "p.23 L124",
+    "p.24 L127",
+    "p.41 L224"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R29",
+   "citation": "Feng 與 MacGeorge（2010）",
+   "authors": "Feng, B., & MacGeorge, E. L.",
+   "year": "2010",
+   "title": "The influences of message and source factors on advice outcomes",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2010_Bo_Feng_The_Influences_of_Message_and_Sourc.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2010_Bo_Feng_The_Influences_of_Message_and_Sourc.md",
+   "doi": "https://doi.org/10.1177/0093650210368258",
+   "url": "",
+   "cited_at": [
+    "p.21 L117"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R30",
+   "citation": "Giannantonio 等人（2019）",
+   "authors": "Giannantonio, C. M., Hurley-Hanson, A. E., Segrest, S. L., Perrewé, P. L., & Ferris, G. R.",
+   "year": "2019",
+   "title": "Effects of recruiter friendliness and job attribute information on recruitment outcomes",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2019_Giannantonio_Effects_of_recruiter_friendliness_a.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2019_Giannantonio_Effects_of_recruiter_friendliness_a.md",
+   "doi": "https://doi.org/10.1108/PR-01-2018-0037",
+   "url": "",
+   "cited_at": [
+    "p.31 L177",
+    "p.31 L180",
+    "p.34 L203"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R31",
+   "citation": "Goode（1960）",
+   "authors": "Goode, W. J.",
+   "year": "1960",
+   "title": "A theory of role strain",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/1960_Goode_A_Theory_of_Role_Strain.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "1960_Goode_A_Theory_of_Role_Strain.md",
+   "doi": "https://doi.org/10.2307/2092933",
+   "url": "",
+   "cited_at": [
+    "p.15 L85",
+    "p.17 L96",
+    "p.18 L101",
+    "p.21 L112"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R32",
+   "citation": "Guest 等人（2006）",
+   "authors": "Guest, G., Bunce, A., & Johnson, L.",
+   "year": "2006",
+   "title": "How many interviews are enough?",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2006_Guest_How_Many_Interviews_Are_Enough.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2006_Guest_How_Many_Interviews_Are_Enough.md",
+   "doi": "https://doi.org/10.1177/1525822X05279903",
+   "url": "",
+   "cited_at": [
+    "p.44 L246"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R33",
+   "citation": "Guntzviller 與 MacGeorge（2013）",
+   "authors": "Guntzviller, L. M., & MacGeorge, E. L.",
+   "year": "2013",
+   "title": "Modeling interactional influence in advice exchanges: Advice giver goals and recipient evaluations",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2013_Guntzviller_Modeling_Interactional_Influence_in.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2013_Guntzviller_Modeling_Interactional_Influence_in.md",
+   "doi": "https://doi.org/10.1080/03637751.2012.739707",
+   "url": "",
+   "cited_at": [
+    "p.21 L117",
+    "p.22 L121",
+    "p.24 L127"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R34",
+   "citation": "Kallio 等人（2016）",
+   "authors": "Kallio, H., Pietilä, A.-M., Johnson, M., & Kangasniemi, M.",
+   "year": "2016",
+   "title": "Systematic methodological review: Developing a framework for a qualitative semi-structured interview guide",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2016_Kallio_Systematic_methodological_review_d.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2016_Kallio_Systematic_methodological_review_d.md",
+   "doi": "https://doi.org/10.1111/jan.13031",
+   "url": "",
+   "cited_at": [
+    "p.47 L268"
+   ],
+   "note": "Accepted Article 版：無期刊頁碼，printed 未偵測"
+  },
+  {
+   "ref_id": "R35",
+   "citation": "Katz 與 Kahn（1966）",
+   "authors": "Katz, D., & Kahn, R. L.",
+   "year": "1966",
+   "title": "The social psychology of organizations",
+   "status": "已取得全文（OCR 文字，未經人工全文校對）",
+   "status_detail": "已取得（OCR 文字層，未經人工校對）",
+   "pdf_path": "01_papers/raw_pdf/1966_Katz_The_Social_Psychology_of_Organizations.pdf",
+   "ocr_pdf_path": "01_papers/ocr_searchable_pdf/1966_Katz_The_Social_Psychology_of_Organizations_OCR可搜尋版.pdf",
+   "md_file": "1966_Katz_The_Social_Psychology_of_Organizations.md",
+   "doi": "",
+   "url": "",
+   "cited_at": [
+    "p.10 L57",
+    "p.13 L73",
+    "p.16 L88",
+    "p.21 L112"
+   ],
+   "note": "掃描本頁序錯亂（相鄰兩頁前後對調）、含重複頁，印刷頁 182–183 未見於掃描檔，部分頁面右緣文字被裁切；頁碼錨點逐頁對照頁首印刷頁碼（≈ 為依前後頁推定，— 為無法判定）。論文引用頁已逐頁目視確認：頁 177＝PDF 187、184＝194、185＝193、186＝196、187＝195、188＝198、189＝197、190＝200"
+  },
+  {
+   "ref_id": "R36",
+   "citation": "Klotz 等人（2013）",
+   "authors": "Klotz, A. C., da Motta Veiga, S. P., Buckley, M. R., & Gavin, M. B.",
+   "year": "2013",
+   "title": "The role of trustworthiness in recruitment and selection: A review and guide for future research",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2013_Klotz_The_role_of_trustworthiness_in_recr.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2013_Klotz_The_role_of_trustworthiness_in_recr.md",
+   "doi": "https://doi.org/10.1002/job.1891",
+   "url": "",
+   "cited_at": [
+    "p.5 L27",
+    "p.25 L134",
+    "p.26 L148"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R37",
+   "citation": "Landis 等人（2022）",
+   "authors": "Landis, B., Fisher, C. M., & Menges, J. I.",
+   "year": "2022",
+   "title": "How employees react to unsolicited and solicited advice in the workplace: Implications for using advice, learning, and performance",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2022_Landis_How_employees_react_to_unsolicited.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2022_Landis_How_employees_react_to_unsolicited.md",
+   "doi": "https://doi.org/10.1037/apl0000876",
+   "url": "",
+   "cited_at": [
+    "p.22 L122"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R38",
+   "citation": "Lincoln 與 Guba（1985）",
+   "authors": "Lincoln, Y. S., & Guba, E. G.",
+   "year": "1985",
+   "title": "Naturalistic inquiry",
+   "status": "只有部分內容",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/1985_Lincoln_Naturalistic_Inquiry_(Ch._11_Estab.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "1985_Lincoln_Naturalistic_Inquiry_(Ch._11_Estab.md",
+   "doi": "",
+   "url": "",
+   "cited_at": [
+    "p.51 L303"
+   ],
+   "note": "只收錄第 11 章（Establishing trustworthiness），非全書；僅收錄專書第 11 章"
+  },
+  {
+   "ref_id": "R39",
+   "citation": "MacGeorge、Guntzviller、Branch 等人（2016）",
+   "authors": "MacGeorge, E. L., Guntzviller, L. M., Branch, S. E., & Yakova, L.",
+   "year": "2016",
+   "title": "Paths of resistance: An interpretive analysis of trajectories in less satisfying advice interactions",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2016_MacGeorge_Paths_of_Resistance.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2016_MacGeorge_Paths_of_Resistance.md",
+   "doi": "https://doi.org/10.1177/0261927X15611920",
+   "url": "",
+   "cited_at": [
+    "p.23 L124",
+    "p.24 L127",
+    "p.41 L224"
+   ],
+   "note": "作者 pre-press 版：printed 為手稿頁碼，非期刊頁碼；作者 pre-press 版，無期刊頁碼；正式版 JLSP 35(5) 548–568"
+  },
+  {
+   "ref_id": "R40",
+   "citation": "MacGeorge、Guntzviller、Hanasono 等人（2016）",
+   "authors": "MacGeorge, E. L., Guntzviller, L. M., Hanasono, L. K., & Feng, B.",
+   "year": "2016",
+   "title": "Testing advice response theory in interactions with friends",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2016_MacGeorge_Testing_Advice_Response_Theory_in_I.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2016_MacGeorge_Testing_Advice_Response_Theory_in_I.md",
+   "doi": "https://doi.org/10.1177/0093650213510938",
+   "url": "",
+   "cited_at": [
+    "p.22 L118",
+    "p.21 L118",
+    "p.24 L127",
+    "p.41 L224"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R41",
+   "citation": "MacGeorge 與 Van Swol（2019）",
+   "authors": "MacGeorge, E., & Van Swol, L.",
+   "year": "2019",
+   "title": "Advice: Communicating to support and influence",
+   "status": "尚缺全文",
+   "status_detail": "尚缺全文－封閉訂閱（Oxford Research Encyclopedia），無合法公開全文",
+   "pdf_path": "",
+   "ocr_pdf_path": "",
+   "md_file": "",
+   "doi": "https://doi.org/10.1093/acrefore/9780190228613.013.178",
+   "url": "",
+   "cited_at": [
+    "p.4 L24"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R42",
+   "citation": "Magsamen-Conrad（2023）",
+   "authors": "Magsamen-Conrad, K.",
+   "year": "2023",
+   "title": "Communication research in real life",
+   "status": "尚缺全文",
+   "status_detail": "尚缺全文－線上教科書可免費閱讀，但網站阻擋自動下載，需人工另存",
+   "pdf_path": "",
+   "ocr_pdf_path": "",
+   "md_file": "",
+   "doi": "",
+   "url": "https://pressbooks.uiowa.edu/ssresearchmethodscommunicationonline/",
+   "cited_at": [
+    "p.46 L252"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R43",
+   "citation": "Mayer 等人（1995）",
+   "authors": "Mayer, R. C., Davis, J. H., & Schoorman, F. D.",
+   "year": "1995",
+   "title": "An integrative model of organizational trust",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/1995_Mayer_An_Integrative_Model_of_Organizatio.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "1995_Mayer_An_Integrative_Model_of_Organizatio.md",
+   "doi": "https://doi.org/10.5465/amr.1995.9508080335",
+   "url": "",
+   "cited_at": [
+    "p.5 L27",
+    "p.25 L133",
+    "p.25 L137",
+    "p.25 L139",
+    "p.26 L142",
+    "p.26 L144",
+    "p.41 L224"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R44",
+   "citation": "McLaughlin（2017）",
+   "authors": "McLaughlin, C. D.",
+   "year": "2017",
+   "title": "Where has my recruiter gone?",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2017_McLaughlin_WHERE_HAS_MY_RECRUITER_GONE_THE_EF.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2017_McLaughlin_WHERE_HAS_MY_RECRUITER_GONE_THE_EF.md",
+   "doi": "",
+   "url": "https://jewlscholar.mtsu.edu/items/2e5a1fd2-d1ba-4d46-8ac2-fb4f43047a08",
+   "cited_at": [
+    "p.31 L183",
+    "p.34 L203"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R45",
+   "citation": "Miller 與 Jablin（1991）",
+   "authors": "Miller, V. D., & Jablin, F. M.",
+   "year": "1991",
+   "title": "Information seeking during organizational entry: Influences, tactics, and a model of the process",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/1991_Miller_Information_Seeking_during_Organiza.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "1991_Miller_Information_Seeking_during_Organiza.md",
+   "doi": "https://doi.org/10.5465/amr.1991.4278997",
+   "url": "",
+   "cited_at": [
+    "p.15 L82",
+    "p.21 L112"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R46",
+   "citation": "Miller 等人（1999）",
+   "authors": "Miller, V. D., Johnson, J. R., Hart, Z., & Peterson, D. L.",
+   "year": "1999",
+   "title": "A test of antecedents and outcomes of employee role negotiation ability",
+   "status": "已取得全文（OCR 文字，未經人工全文校對）",
+   "status_detail": "已取得（OCR 文字層，未經人工校對）",
+   "pdf_path": "01_papers/raw_pdf/1999_Miller_A_test_of_antecedents_and_outcomes.pdf",
+   "ocr_pdf_path": "01_papers/ocr_searchable_pdf/1999_Miller_A_test_of_antecedents_and_outcomes_OCR可搜尋版.pdf",
+   "md_file": "1999_Miller_A_test_of_antecedents_and_outcomes.md",
+   "doi": "https://doi.org/10.1080/00909889909365522",
+   "url": "",
+   "cited_at": [
+    "p.13 L74",
+    "p.18 L103",
+    "p.21 L112"
+   ],
+   "note": "掃描檔缺印刷頁 26（PDF 第 2 頁為頁 25，第 3 頁即為頁 27）；論文引用的頁 24、25 均在檔內"
+  },
+  {
+   "ref_id": "R47",
+   "citation": "Phillips（1998）",
+   "authors": "Phillips, J. M.",
+   "year": "1998",
+   "title": "Effects of realistic job previews on multiple organizational outcomes: A meta-analysis",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/1998_Phillips_EFFECTS_OF_REALISTIC_JOB_PREVIEWS_O.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "1998_Phillips_EFFECTS_OF_REALISTIC_JOB_PREVIEWS_O.md",
+   "doi": "https://doi.org/10.5465/256964",
+   "url": "",
+   "cited_at": [
+    "p.5 L28",
+    "p.28 L162"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R48",
+   "citation": "Rizzo 等人（1970）",
+   "authors": "Rizzo, J. R., House, R. J., & Lirtzman, S. I.",
+   "year": "1970",
+   "title": "Role conflict and ambiguity in complex organizations",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/1970_Rizzo_Role_Conflict_and_Ambiguity_in_Comp.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "1970_Rizzo_Role_Conflict_and_Ambiguity_in_Comp.md",
+   "doi": "https://doi.org/10.2307/2391486",
+   "url": "",
+   "cited_at": [
+    "p.14 L81",
+    "p.16 L88",
+    "p.16 L92",
+    "p.21 L112"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R49",
+   "citation": "Roberts（2020）",
+   "authors": "Roberts, R. E.",
+   "year": "2020",
+   "title": "Qualitative interview questions: Guidance for novice researchers",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2020_Roberts_Qualitative_Interview_Questions_Gu.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2020_Roberts_Qualitative_Interview_Questions_Gu.md",
+   "doi": "https://doi.org/10.46743/2160-3715/2020.4640",
+   "url": "",
+   "cited_at": [
+    "p.45 L252",
+    "p.47 L266",
+    "p.48 L269"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R50",
+   "citation": "Saunders 等人（2018）",
+   "authors": "Saunders, B., Sim, J., Kingstone, T., Baker, S., Waterfield, J., Bartlam, B., Burroughs, H., & Jinks, C.",
+   "year": "2018",
+   "title": "Saturation in qualitative research: Exploring its conceptualization and operationalization",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2018_Saunders_Saturation_in_qualitative_research.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2018_Saunders_Saturation_in_qualitative_research.md",
+   "doi": "https://doi.org/10.1007/s11135-017-0574-8",
+   "url": "",
+   "cited_at": [
+    "p.44 L246"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R51",
+   "citation": "Schmitz-Wilhelmy 與 Truxillo（2025）",
+   "authors": "Schmitz-Wilhelmy, A., & Truxillo, D. M.",
+   "year": "2025",
+   "title": "Reality or illusion: A qualitative study on interviewer job previews and applicant self-presentation",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2025_Schmitz-Wilhelmy_Reality_or_illusion_A_qualitative.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2025_Schmitz-Wilhelmy_Reality_or_illusion_A_qualitative.md",
+   "doi": "https://doi.org/10.1111/ijsa.12495",
+   "url": "",
+   "cited_at": [
+    "p.29 L166"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R52",
+   "citation": "Tracy（2010）",
+   "authors": "Tracy, S. J.",
+   "year": "2010",
+   "title": "Qualitative quality: Eight \"big-tent\" criteria for excellent qualitative research",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2010_Tracy_Qualitative_Quality_Eight_“Big-Ten.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2010_Tracy_Qualitative_Quality_Eight_“Big-Ten.md",
+   "doi": "https://doi.org/10.1177/1077800410383121",
+   "url": "",
+   "cited_at": [
+    "p.45 L250"
+   ],
+   "note": ""
+  },
+  {
+   "ref_id": "R53",
+   "citation": "Vu 等人（2025）",
+   "authors": "Vu, N. C., Li, Y., & High, A. C.",
+   "year": "2025",
+   "title": "Advice response theory: A meta-analytic review",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2025_Vu_Advice_Response_Theory_A_Meta-Anal.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2025_Vu_Advice_Response_Theory_A_Meta-Anal.md",
+   "doi": "https://doi.org/10.1177/00936502251351041",
+   "url": "",
+   "cited_at": [
+    "p.22 L118",
+    "p.22 L119",
+    "p.23 L124",
+    "p.24 L127"
+   ],
+   "note": "Online First 版：printed 即本版頁碼，正式卷期頁碼可能不同；Online First 版（尚無正式卷期），頁碼可能變動"
+  },
+  {
+   "ref_id": "R54",
+   "citation": "Wilhelmy 等人（2022）",
+   "authors": "Wilhelmy, A., Truxillo, D. M., & Funk, F.",
+   "year": "2022",
+   "title": "Reciprocity or backfiring?",
+   "status": "已取得全文",
+   "status_detail": "已取得（有文字層）",
+   "pdf_path": "01_papers/raw_pdf/2022_Wilhelmy_Reciprocity_or_backfiring_Examinin.pdf",
+   "ocr_pdf_path": "",
+   "md_file": "2022_Wilhelmy_Reciprocity_or_backfiring_Examinin.md",
+   "doi": "https://doi.org/10.1111/ijsa.12371",
+   "url": "",
+   "cited_at": [
+    "p.29 L165"
+   ],
+   "note": ""
+  }
+ ]
+}

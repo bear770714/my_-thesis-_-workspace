@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "literature-workflow": {
+      "type": "stdio",
+      "command": "C:\\Users\\USER\\.venvs\\thesis_env\\python.exe",
+      "args": [
+        "-B",
+        "C:\\菸酒生\\碩二\\大數據\\my_ thesis _ workspace\\scripts\\literature_workflow_mcp.py"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    "paper-retriever": {
+      "type": "stdio",
+      "command": "C:\\Users\\USER\\.venvs\\thesis_env\\python.exe",
+      "args": [
+        "-B",
+        "C:\\菸酒生\\碩二\\大數據\\my_ thesis _ workspace\\scripts\\paper_retriever_mcp.py"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    }
+  }
+}

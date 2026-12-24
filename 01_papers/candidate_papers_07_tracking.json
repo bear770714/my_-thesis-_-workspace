@@ -1,0 +1,120 @@
+{
+  "sequence_id": "07",
+  "candidate_file": "candidate_papers_07.md",
+  "query": "military recruiter interact ...",
+  "last_updated": "2026-10-08 14:55:12",
+  "summary": {
+    "total_candidates": 10,
+    "total_included": 10,
+    "oa_downloaded": 4,
+    "subscription_provided": 0,
+    "subscription_pending": 6
+  },
+  "oa_downloaded_papers": [
+    {
+      "index": 1,
+      "title": "GPT-4 Technical Report",
+      "first_author": "OpenAI",
+      "year": 2023,
+      "source": "arXiv (Cornell University)",
+      "doi": "https://doi.org/10.4230/lipics.cosit.2024.11",
+      "pdf_filename": "2023_OpenAI_GPT-4_Technical_Report.pdf",
+      "pdf_path": "01_papers\\raw_pdf\\2023_OpenAI_GPT-4_Technical_Report.pdf",
+      "file_size_kb": 5122.6,
+      "download_time": "2026-10-08 14:54:49"
+    },
+    {
+      "index": 2,
+      "title": "Interpreting Black-Box Models: A Review on Explainable Artificial Intelligence",
+      "first_author": "Hassija",
+      "year": 2023,
+      "source": "Cognitive Computation",
+      "doi": "https://doi.org/10.1007/s12559-023-10179-8",
+      "pdf_filename": "2023_Hassija_Interpreting_Black-Box_Models__A_Re.pdf",
+      "pdf_path": "01_papers\\raw_pdf\\2023_Hassija_Interpreting_Black-Box_Models__A_Re.pdf",
+      "file_size_kb": 2143.4,
+      "download_time": "2026-10-08 14:54:53"
+    },
+    {
+      "index": 5,
+      "title": "Aging and aging-related diseases: from molecular mechanisms to interventions and treatments",
+      "first_author": "Guo",
+      "year": 2022,
+      "source": "Signal Transduction and Targeted Therapy",
+      "doi": "https://doi.org/10.1038/s41392-022-01251-0",
+      "pdf_filename": "2022_Guo_Aging_and_aging-related_diseases__f.pdf",
+      "pdf_path": "01_papers\\raw_pdf\\2022_Guo_Aging_and_aging-related_diseases__f.pdf",
+      "file_size_kb": 5683.1,
+      "download_time": "2026-10-08 14:55:02"
+    },
+    {
+      "index": 10,
+      "title": "Digital twins for health: a scoping review",
+      "first_author": "Katsoulakis",
+      "year": 2024,
+      "source": "npj Digital Medicine",
+      "doi": "https://doi.org/10.1038/s41746-024-01073-0",
+      "pdf_filename": "2024_Katsoulakis_Digital_twins_for_health__a_scoping.pdf",
+      "pdf_path": "01_papers\\raw_pdf\\2024_Katsoulakis_Digital_twins_for_health__a_scoping.pdf",
+      "file_size_kb": 1358.4,
+      "download_time": "2026-10-08 14:55:12"
+    }
+  ],
+  "subscription_provided_papers": [],
+  "subscription_pending_papers": [
+    {
+      "index": 3,
+      "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+      "first_author": "Park",
+      "year": 2023,
+      "source": "ACM Symposium on User Interface Software and Technology (UIST)",
+      "doi": "https://doi.org/10.1145/3586183.3606763",
+      "suggested_filename": "2023_Park_Generative_Agents__Interactive_Simu.pdf"
+    },
+    {
+      "index": 4,
+      "title": "Cancer chemotherapy and beyond: Current status, drug candidates, associated risks and progress in targeted therapeutics",
+      "first_author": "Anand",
+      "year": 2022,
+      "source": "Genes & Diseases",
+      "doi": "https://doi.org/10.1016/j.gendis.2022.02.007",
+      "suggested_filename": "2022_Anand_Cancer_chemotherapy_and_beyond__Cur.pdf"
+    },
+    {
+      "index": 6,
+      "title": "Mental Health Surveillance Among Children — United States, 2013–2019",
+      "first_author": "Bitsko",
+      "year": 2022,
+      "source": "MMWR Supplements",
+      "doi": "https://doi.org/10.15585/mmwr.su7102a1",
+      "suggested_filename": "2022_Bitsko_Mental_Health_Surveillance_Among_Ch.pdf"
+    },
+    {
+      "index": 7,
+      "title": "Traumatic brain injury: progress and challenges in prevention, clinical care, and research",
+      "first_author": "Maas",
+      "year": 2022,
+      "source": "The Lancet Neurology",
+      "doi": "https://doi.org/10.1016/s1474-4422(22)00309-x",
+      "suggested_filename": "2022_Maas_Traumatic_brain_injury__progress_an.pdf"
+    },
+    {
+      "index": 8,
+      "title": "Global and Regional Trends and Drivers of Fire Under Climate Change",
+      "first_author": "Jones",
+      "year": 2022,
+      "source": "Reviews of Geophysics",
+      "doi": "https://doi.org/10.1029/2020rg000726",
+      "suggested_filename": "2022_Jones_Global_and_Regional_Trends_and_Driv.pdf"
+    },
+    {
+      "index": 9,
+      "title": "Reporting guideline for the early-stage clinical evaluation of decision support systems driven by artificial intelligence: DECIDE-AI",
+      "first_author": "Vasey",
+      "year": 2022,
+      "source": "Nature Medicine",
+      "doi": "https://doi.org/10.1038/s41591-022-01772-9",
+      "suggested_filename": "2022_Vasey_Reporting_guideline_for_the_early-s.pdf"
+    }
+  ]
+}
